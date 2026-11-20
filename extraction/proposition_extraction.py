@@ -235,7 +235,7 @@ Visit zoo after museum
 
 Spend at least two hours at the zoo.
 
-I would also like to visit a nice restaurant.
+I would also like to visit a good park.
 
 Visit the zoo before the aquarium.
 
