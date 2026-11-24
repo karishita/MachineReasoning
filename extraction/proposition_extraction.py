@@ -90,6 +90,17 @@ SUPPORTED PROPOSITION TYPES:
    - unit
    - source_requirement
 
+6. must_visit:
+    When the user requires visiting a place or performing
+    an activity, extract a must_visit proposition.
+
+Fields:
+- id
+- type: "must_visit"
+- activity: the name of the required place or activity
+- source_requirement: the original user requirement text
+
+
 IMPORTANT RULES:
 
 1. Extract every distinct requirement separately.
@@ -118,7 +129,7 @@ AMBIGUITY AND UNSUPPORTED REQUIREMENTS:
 3. Put ambiguous requirements in the warnings list.
 
 4. If a requirement cannot be represented using
-   the five supported proposition types, put it
+   the six supported proposition types, put it
    in unsupported_requirements.
 
 5. Do not silently discard any user requirement.

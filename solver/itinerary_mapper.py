@@ -224,6 +224,22 @@ def map_travel_duration_proposition(proposition, activity_by_name):
         "unit": proposition["unit"]
     }
 
+def map_must_visit_proposition(proposition, activity_by_name):
+
+    activity_name = proposition["activity"]
+
+    matches = find_matching_activities(
+        activity_by_name,
+        activity_name
+    )
+
+    return {
+        "proposition_id": proposition["id"],
+        "type": proposition["type"],
+        "activity": activity_name,
+        "matches": matches
+    }
+
 def verify_mapped_ordering(mapped_proposition):
 
     subject_matches = mapped_proposition["subject_matches"]
@@ -412,6 +428,27 @@ def verify_mapped_travel_duration(mapped_proposition):
 
     return results
 
+def verify_mapped_must_visit(mapped_proposition):
+
+    matches = mapped_proposition["matches"]
+
+    required_activity = mapped_proposition["activity"]
+
+    # The activity must appear at least once in the itinerary.
+    is_satisfied = len(matches) > 0
+
+    return [
+        {
+            "activity": required_activity,
+            "found": is_satisfied,
+            "matched_activities": [
+                activity["name"]
+                for activity in matches
+            ],
+            "satisfied": is_satisfied
+        }
+    ]
+
 def verify_all_propositions(propositions, activity_by_name):
 
     proposition_reports = []
@@ -480,6 +517,19 @@ def verify_all_propositions(propositions, activity_by_name):
             )
 
             results = verify_mapped_travel_duration(mapped)
+
+
+        # ------------------------------------------------
+        # 6. Must visit
+        # ------------------------------------------------
+        elif proposition_type == "must_visit":
+
+            mapped = map_must_visit_proposition(
+                proposition,
+                activity_by_name
+            )
+
+            results = verify_mapped_must_visit(mapped)
 
         # ------------------------------------------------
         # Unsupported proposition type

@@ -104,6 +104,13 @@ class ActivityDurationProposition(BaseProposition):
 
         return self
 
+# 6. Must-visit constraint
+class MustVisitProposition(BaseProposition):
+
+    type: Literal["must_visit"] = "must_visit"
+
+    activity: str
+
 
 # Combine all proposition types
 Proposition = Annotated[
@@ -112,6 +119,7 @@ Proposition = Annotated[
         TimeWindowProposition,
         NoOverlapProposition,
         TravelDurationProposition,
+        MustVisitProposition,
         ActivityDurationProposition
     ],
     Field(discriminator="type")

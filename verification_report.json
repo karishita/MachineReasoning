@@ -1,12 +1,43 @@
 {
     "verification_status": "violated",
-    "total_propositions": 1,
-    "satisfied": 0,
+    "total_propositions": 3,
+    "satisfied": 2,
     "violated": 1,
     "errors": 0,
     "propositions": [
         {
             "proposition_id": "P1",
+            "type": "must_visit",
+            "status": "satisfied",
+            "checks": [
+                {
+                    "activity": "Eiffel Tower",
+                    "found": true,
+                    "matched_activities": [
+                        "Eiffel Tower Visit"
+                    ],
+                    "satisfied": true
+                }
+            ]
+        },
+        {
+            "proposition_id": "P2",
+            "type": "must_visit",
+            "status": "satisfied",
+            "checks": [
+                {
+                    "activity": "Louvre",
+                    "found": true,
+                    "matched_activities": [
+                        "Louvre Museum \u2013 Morning Session",
+                        "Louvre Museum \u2013 Afternoon Session"
+                    ],
+                    "satisfied": true
+                }
+            ]
+        },
+        {
+            "proposition_id": "P3",
             "type": "time_window",
             "status": "violated",
             "checks": [
