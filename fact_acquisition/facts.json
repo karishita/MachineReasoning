@@ -1,0 +1,22 @@
+{
+    "travel": [
+        {
+            "origin": "Bengaluru, KA, India",
+            "destination": "Mysuru, KA, India",
+            "mode": "drive",
+            "duration_minutes": 97.24,
+            "distance_km": 141.79,
+            "source": "Geoapify Routing API"
+        }
+    ],
+    "places": [
+        {
+            "name": "Alipur",
+            "place_id": "51eeceda6d174a5340596c43c5387fcb3c40c00208920306416c69707572e2031a67656f6e616d65733a6c6f63616c6974793a3132363832343034",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-26T13:20:17.693434+00:00"
+        }
+    ]
+}
