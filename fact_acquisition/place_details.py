@@ -3,7 +3,7 @@ import requests
 from datetime import datetime, timezone
 from dotenv import load_dotenv
 
-from geocoding import geocode_place
+from .geocoding import geocode_place
 
 load_dotenv()
 

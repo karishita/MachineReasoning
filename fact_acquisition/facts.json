@@ -17,6 +17,54 @@
             "opening_hours_available": false,
             "source": "Geoapify Place Details API",
             "retrieved_at": "2026-11-26T13:20:17.693434+00:00"
+        },
+        {
+            "name": "Mysore Palace",
+            "place_id": "5155d33fd2f1295340599b30abc1459c2840f00102f90106b41e2700000000c0020192030d4d79736f72652050616c616365",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-28T12:50:13.854850+00:00"
+        },
+        {
+            "name": "Victoria Memorial, Kolkata",
+            "place_id": "5140a6b569ec15564059f9c32a39828b3640f00102f901aed6270200000000c00201920311566963746f726961204d656d6f7269616c",
+            "opening_hours_raw": "Tu-Fr 10:00-18:00, Sa-Su 10:00-20:00, PH closed",
+            "opening_hours_available": true,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-28T12:50:44.808770+00:00"
+        },
+        {
+            "name": "The Blue Yonder",
+            "place_id": "5126eabb114cf553405920d50b9986e02740f00103f90161ec4ccf00000000c0020392030f54686520426c756520596f6e646572e203256f70656e7374726565746d61703a616464726573733a6e6f64652f33343737393234393631",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-28T13:35:34.212555+00:00"
+        },
+        {
+            "name": "Pension de famille de la Bourdonnais",
+            "place_id": "51877f22603ef5534059fb4f487c38da2740f00103f901195c1c0d01000000c0020192031a477565737420486f757365204c6120426f7572646f6e6e616973e203236f70656e7374726565746d61703a76656e75653a6e6f64652f34353134393239363839",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-28T13:35:59.198537+00:00"
+        },
+        {
+            "name": "Rue de L'eveche",
+            "place_id": "517445292158f5534059132ba391cfdb2740c0020492030f527565206465204c27657665636865e203266f70656e7374726565746d61703a7374726565743a706f6c796c696e653a3234373239333236",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-28T13:36:14.891019+00:00"
+        },
+        {
+            "name": "18, Rue CAPITAINE MARIUS XAVIER, Grand Bazaar, Puducherry - 605001, PY, India",
+            "place_id": "511b95e53540f5534059dec02ed4abde2740f00102f9013c8d184700000000c00203e203246f70656e7374726565746d61703a616464726573733a7761792f31313932373931333536",
+            "opening_hours_raw": null,
+            "opening_hours_available": false,
+            "source": "Geoapify Place Details API",
+            "retrieved_at": "2026-11-28T13:36:27.562993+00:00"
         }
     ]
 }

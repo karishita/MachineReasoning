@@ -2,7 +2,7 @@ import os
 import requests
 from dotenv import load_dotenv
 
-from geocoding import geocode_place
+from .geocoding import geocode_place
 
 load_dotenv()
 
