@@ -1,68 +1,117 @@
 {
-    "verification_status": "violated",
-    "total_propositions": 3,
-    "satisfied": 2,
-    "violated": 1,
-    "errors": 0,
-    "propositions": [
-        {
-            "proposition_id": "P1",
-            "type": "must_visit",
-            "status": "satisfied",
-            "checks": [
+    "itinerary_variant": "with_context",
+    "user_constraint_verification": {
+        "verification_status": "verification_incomplete",
+        "total_propositions": 5,
+        "satisfied": 1,
+        "violated": 2,
+        "errors": 2,
+        "propositions": [
+            {
+                "proposition_id": "P1",
+                "type": "must_visit",
+                "status": "satisfied",
+                "checks": [
+                    {
+                        "activity": "Victoria Memorial",
+                        "found": true,
+                        "matched_activities": [
+                            "Visit Victoria Memorial"
+                        ],
+                        "satisfied": true
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P2",
+                "type": "must_visit",
+                "status": "violated",
+                "checks": [
+                    {
+                        "activity": "tigers",
+                        "found": false,
+                        "matched_activities": [],
+                        "satisfied": false
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P3",
+                "type": "must_visit",
+                "status": "violated",
+                "checks": [
+                    {
+                        "activity": "unicorns",
+                        "found": false,
+                        "matched_activities": [],
+                        "satisfied": false
+                    }
+                ]
+            },
+            {
+                "proposition_id": "P4",
+                "type": "ordering",
+                "status": "error",
+                "reason": "No matching activities found."
+            },
+            {
+                "proposition_id": "P5",
+                "type": "time_window",
+                "status": "error",
+                "reason": "No matching activities found."
+            }
+        ]
+    },
+    "real_world_verification": {
+        "opening_hours": {
+            "summary": {
+                "total_checked": 6,
+                "satisfied": 2,
+                "violations": 1,
+                "unknown": 3
+            },
+            "details": [
                 {
-                    "activity": "Eiffel Tower",
-                    "found": true,
-                    "matched_activities": [
-                        "Eiffel Tower Visit"
-                    ],
-                    "satisfied": true
-                }
-            ]
-        },
-        {
-            "proposition_id": "P2",
-            "type": "must_visit",
-            "status": "satisfied",
-            "checks": [
-                {
-                    "activity": "Louvre",
-                    "found": true,
-                    "matched_activities": [
-                        "Louvre Museum \u2013 Morning Session",
-                        "Louvre Museum \u2013 Afternoon Session"
-                    ],
-                    "satisfied": true
-                }
-            ]
-        },
-        {
-            "proposition_id": "P3",
-            "type": "time_window",
-            "status": "violated",
-            "checks": [
-                {
-                    "activity_id": "A4",
-                    "activity_name": "Lunch near Eiffel Tower",
-                    "start_time": "12:45",
-                    "end_time": "13:45",
-                    "satisfied": false
+                    "status": "satisfied",
+                    "satisfied": true,
+                    "reason": "Activity falls within opening hours.",
+                    "activity_name": "Check‑in at hotel",
+                    "place_name": "Roland Hotel",
+                    "opening_hours": "24/7"
                 },
                 {
-                    "activity_id": "A11",
-                    "activity_name": "Lunch at Louvre Caf\u00e9",
-                    "start_time": "12:35",
-                    "end_time": "13:20",
-                    "satisfied": false
+                    "status": "violation",
+                    "satisfied": false,
+                    "reason": "Place is closed at 2026-11-30 12:00",
+                    "activity_name": "Visit Victoria Memorial",
+                    "place_name": "ভিক্টোরিয়া মেমোরিয়াল হল",
+                    "opening_hours": "Tu-Fr 10:00-18:00, Sa-Su 10:00-20:00, PH closed"
                 },
                 {
-                    "activity_id": "A19",
-                    "activity_name": "Lunch near Mus\u00e9e d'Orsay",
-                    "start_time": "12:15",
-                    "end_time": "13:15",
-                    "satisfied": false
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "unknown",
+                    "satisfied": null,
+                    "reason": "Opening hours are unavailable."
+                },
+                {
+                    "status": "satisfied",
+                    "satisfied": true,
+                    "reason": "Activity falls within opening hours.",
+                    "activity_name": "Dinner at Pow Hing Express",
+                    "place_name": "Pow Hing express",
+                    "opening_hours": "Mo-Su 12:30-23:00"
                 }
             ]
         }
-    ]
+    },
+    "overall_real_world_status": "violations_found"
 }

@@ -15,9 +15,23 @@ def load_itinerary(file_path):
         data = json.load(file)
 
     # Extract the actual itinerary object
-    itinerary_data = data["final_itinerary"]
+    ITINERARY_VARIANT = "with_context"
 
-    return itinerary_data
+    if "itineraries" in data:
+
+        selected_itinerary = data[
+            "itineraries"
+        ][ITINERARY_VARIANT]["final_itinerary"]
+
+    elif "final_itinerary" in data:
+
+        selected_itinerary = data["final_itinerary"]
+
+    else:
+
+        selected_itinerary = data
+
+    return selected_itinerary
 
 
 def extract_activities(itinerary_data):
@@ -104,7 +118,7 @@ def find_matching_activities(activity_by_name, query):
     for activity_name, activities in activity_by_name.items():
 
         # Match exact name or partial name
-        if query == activity_name or activity_name.startswith(query):
+        if query == activity_name or activity_name.find(query) != -1:
 
             matches.extend(activities)
 
